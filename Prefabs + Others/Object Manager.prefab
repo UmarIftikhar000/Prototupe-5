@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5420472304751362645
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7398933846459871596}
+  - component: {fileID: 5977717315659526363}
+  m_Layer: 0
+  m_Name: Object Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7398933846459871596
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5420472304751362645}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.53250194, y: 4.9431214, z: 2.114725}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5977717315659526363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5420472304751362645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e626e00b60f034140ae023b6332ee9d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targets:
+  - {fileID: 2777691929336838581, guid: 0ec081f9b87dc564785ffb4c86abb73f, type: 3}
+  - {fileID: 7926597387166626791, guid: 953cc0a25ed54914dacdbec1a4a95dac, type: 3}
+  - {fileID: 716625224463899970, guid: 4fa68ca28b8f99b4b930ddf7d889695d, type: 3}
+  - {fileID: 8018573788042525467, guid: 0965c3064b7ca6046bf7678e80e773a5, type: 3}
+  isGameActive: 0
+  scoreeText: {fileID: 0}
+  gameOverText: {fileID: 0}
+  titleScreen: {fileID: 0}
+  restartGame: {fileID: 0}
+  score: 0
+  repeatTime: 1
